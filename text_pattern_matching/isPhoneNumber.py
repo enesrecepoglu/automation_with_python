@@ -1,4 +1,8 @@
-def is_phone_number(text):
+def is_phone_number(text: str):
+
+    if not text:
+        return False
+
     if len(text) != 12:#1
         return False
     for i in range(0, 3):
@@ -22,3 +26,5 @@ print("Is 415-555-4242 a phone number?")
 print(is_phone_number('415-555-4242'))
 print("Is Moshi moshi a phone number?")
 print(is_phone_number('Moshi moshi'))
+print("Is '' a phone number?")
+print(is_phone_number(''))
