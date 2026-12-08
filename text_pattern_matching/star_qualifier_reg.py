@@ -15,3 +15,8 @@ match1 = haRegex.search('HaHaHa')
 print(match1.group())
 match2 = haRegex.search('HaHa')
 print(match2 == None)
+# means matching at least 3 times of Ha
+haRegex = re.compile(r'(Ha){3,}')
+match1 = haRegex.search('HaHaHaHa')
+print(match1.group())
+
