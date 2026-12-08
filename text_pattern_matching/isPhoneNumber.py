@@ -28,3 +28,11 @@ print("Is Moshi moshi a phone number?")
 print(is_phone_number('Moshi moshi'))
 print("Is '' a phone number?")
 print(is_phone_number(''))
+
+message = 'Call me at 415-555-1011 tomorrow. 415-555-9999 is my office.'
+for i in range(len(message)):
+    segment = message[i: i+12]
+    print(segment)
+    if is_phone_number(segment):
+        print("Phone number found: " + segment)
+print("Done.")
